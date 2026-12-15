@@ -6,13 +6,13 @@
     "alt": "Portrait of Garrett Mickelsen"
   },
   "TRANSPARENT_LOGO": {
-    "png": "assets/logo/CradleOfLife_HeaderLogo_920x430.png",
+    "png": "assets/logo/CradleOfLife_Logo_Transparent.png",
     "svg": "",
-    "resolution": "920 x 430"
+    "resolution": "1280 x 720"
   },
   "KEY_ART_MASTER": {
-    "src": "assets/key-art/CradleOfLife_LibraryHero_3840x1240.png",
-    "resolution": "3840 x 1240"
+    "src": "",
+    "resolution": ""
   },
   "GAMEPLAY_CAPTURES": {
     "tactical-combat": {

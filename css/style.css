@@ -1950,25 +1950,9 @@ a:hover { color: #efda98; }
   .story-steps { display: none; }
 }
 
-/* November capsule artwork and layout corrections. */
+/* Press kit artwork and layout. */
 .wordmark {
   gap: 0.45rem;
-}
-
-.wordmark img {
-  width: 64px;
-  height: 64px;
-  flex: none;
-  object-fit: contain;
-}
-
-.story-opening-art {
-  background-color: #070706;
-  background-image: url("../assets/key-art/CradleOfLife_LibraryHero_3840x1240.png");
-  background-position: center -42px;
-  background-repeat: no-repeat;
-  background-size: auto calc(100% - 68px);
-  filter: saturate(0.94) contrast(1.04);
 }
 
 .story-gods-art {
@@ -2012,7 +1996,9 @@ a:hover { color: #efda98; }
 .story-panel-title.is-active { transform: none; }
 
 .hero-logo {
-  display: none;
+  display: block;
+  width: min(100%, clamp(240px, 46svh, 480px));
+  height: auto;
 }
 
 .story-panel-title .hero-hook {
@@ -2055,41 +2041,11 @@ a:hover { color: #efda98; }
 .download-section {
   background:
     linear-gradient(90deg, rgba(5, 9, 15, 0.99) 0%, rgba(6, 10, 18, 0.9) 47%, rgba(20, 12, 34, 0.46) 100%),
-    url("../assets/key-art/CradleOfLife_LibraryHero_3840x1240.png") center / cover no-repeat,
+    url("../assets/key-art/steam-page-background.jpg") center / cover no-repeat,
     #060a10;
 }
 
 @media (min-width: 721px) {
-  .story-sticky::before,
-  .story-sticky::after {
-    content: "";
-    position: absolute;
-    z-index: 3;
-    width: clamp(680px, 46vw, 900px);
-    aspect-ratio: 1232 / 706;
-    background: url("../assets/logo/CradleOfLife_MainLogo_1232x706.png") center / 100% auto no-repeat;
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity 600ms ease;
-  }
-
-  .first-impression[data-story-stage="0"] .story-sticky::before,
-  .first-impression[data-story-stage="0"] .story-sticky::after {
-    opacity: 1;
-  }
-
-  .story-sticky::before {
-    top: 86px;
-    left: max(4vw, calc((100vw - var(--content)) / 2));
-    clip-path: inset(0 42% 55% 0);
-  }
-
-  .story-sticky::after {
-    right: 3vw;
-    bottom: 140px;
-    clip-path: inset(50% 0 0 28%);
-  }
-
   .first-impression[data-story-stage="1"] .story-shade,
   .first-impression[data-story-stage="2"] .story-shade,
   .first-impression[data-story-stage="3"] .story-shade {
@@ -2116,43 +2072,10 @@ a:hover { color: #efda98; }
 }
 
 @media (max-width: 720px) {
-  .wordmark img { width: 60px; height: 60px; }
-
-  .story-sticky::before,
-  .story-sticky::after {
-    content: "";
-    position: absolute;
-    top: 78px;
-    left: 4vw;
-    z-index: 3;
-    width: 92vw;
-    aspect-ratio: 1232 / 706;
-    background: url("../assets/logo/CradleOfLife_MainLogo_1232x706.png") center / 100% auto no-repeat;
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity 600ms ease;
-  }
-
-  .first-impression[data-story-stage="0"] .story-sticky::before,
-  .first-impression[data-story-stage="0"] .story-sticky::after {
-    opacity: 1;
-  }
-
-  .story-sticky::before {
-    clip-path: inset(0 42% 55% 0);
-  }
-
-  .story-sticky::after {
-    top: auto;
-    bottom: calc(100% - 63px - 34svh);
-    clip-path: inset(50% 0 0 28%);
-    transform: translateX(17px);
-  }
-
-  .story-opening-art {
-    background-image: url("../assets/key-art/CradleOfLife_LibraryHero_3840x1240.png");
-    background-position: 45% 63px;
-    background-size: auto 34%;
+  .story-key-art {
+    background-position: center 68px;
+    background-size: 100% auto;
+    transform: none;
   }
 
   .story-gods-art {
@@ -2181,7 +2104,7 @@ a:hover { color: #efda98; }
 
   .story-panel-title { bottom: 5rem; }
   .hero-logo {
-    display: none;
+    width: min(78vw, clamp(130px, 28svh, 250px));
   }
   .story-panel-title .hero-hook { max-width: 95%; font-size: 0.94rem; }
 
@@ -2190,6 +2113,5 @@ a:hover { color: #efda98; }
 }
 
 @media (max-width: 420px) {
-  .wordmark img { width: 56px; height: 56px; }
   .story-panel-title { bottom: 4.8rem; }
 }

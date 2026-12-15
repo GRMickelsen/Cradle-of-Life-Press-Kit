@@ -313,7 +313,7 @@
     const isExpanded = galleryToggle.getAttribute("aria-expanded") === "true";
     secondaryGalleryItems.forEach((item) => { item.hidden = isExpanded; });
     galleryToggle.setAttribute("aria-expanded", String(!isExpanded));
-    galleryToggle.textContent = isExpanded ? "View all 12 screenshots" : "Show six featured screenshots";
+    galleryToggle.textContent = isExpanded ? `View all ${galleryButtons.length} screenshots` : "Show featured screenshots";
 
     if (isExpanded) {
       document.querySelector("#screenshots")?.scrollIntoView({ behavior: reducedMotion.matches ? "auto" : "smooth" });

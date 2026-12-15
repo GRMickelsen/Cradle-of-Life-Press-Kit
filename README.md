@@ -36,11 +36,11 @@ Then visit `http://127.0.0.1:8765/` on the same computer. This local address wil
 4. Keep screenshots truthful to currently playable or publicly announced content.
 5. Run the archive rebuild script described below.
 
-The gallery shows six featured screenshots first and reveals the full set through the **View all 12 screenshots** button. It loads images lazily after the first screenshot. Full-resolution images are used for both viewing and individual downloads.
+The gallery shows featured screenshots first and reveals the full set through the **View all 15 screenshots** button. It loads images lazily after the first screenshot. Full-resolution images are used for both viewing and individual downloads.
 
 ## Update the opening sequence
 
-The four opening chapters are in `index.html` under `first-impression`. The first chapter places a supplied metallic logo over the logo-free 3840 × 1240 library artwork. Desktop uses the 920 × 430 header logo; mobile uses the deeper 1232 × 706 logo layout over a Caelis-focused crop. The remaining chapters use the tactical-combat capture, Shimmer-combat capture, and the Gods and Cradle artwork. The layout and mobile framing are in the final sections of `css/style.css`; chapter switching is handled in `js/main.js`.
+The four opening chapters are in `index.html` under `first-impression`. The title chapter uses the original Gods and Cradle artwork and red logo. The remaining chapters use the tactical-combat capture, Shimmer-combat capture, and a closer view of the Gods and Cradle artwork. The layout and mobile framing are in `css/style.css`; chapter switching is handled in `js/main.js`.
 
 Keep the opening to a small number of short, specific ideas. If a video path changes, update both its `<source>` and poster image in `index.html`.
 
@@ -96,13 +96,13 @@ Each capture supports `preview`, `gif`, `webm`, `mp4`, and `still` paths in `pre
 
 ## Replace the transparent logo
 
-The current transparent press logo is `assets/logo/CradleOfLife_HeaderLogo_920x430.png` and is configured in `press-kit-config.json`. The compact navigation logo remains at `assets/logo/CradleOfLife_ShortcutLogo_512x512.png`.
+The transparent press logo is `assets/logo/CradleOfLife_Logo_Transparent.png` and is configured in `press-kit-config.json`.
 
 Do not upscale the existing Steam header or capsule.
 
 ## Replace the key-art master
 
-The current downloadable master is `assets/key-art/CradleOfLife_LibraryHero_3840x1240.png`. To replace it, update `KEY_ART_MASTER.src` and `KEY_ART_MASTER.resolution` in `press-kit-config.json`.
+When a print-quality master is available, set `KEY_ART_MASTER.src` and `KEY_ART_MASTER.resolution` in `press-kit-config.json` to enable its download.
 
 Do not enlarge the current web art to create this file.
 

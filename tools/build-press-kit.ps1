@@ -40,7 +40,7 @@ Release status: Coming soon
 Platforms: Windows and macOS
 Press contact: $pressEmail
 
-This archive was assembled from current public Steam materials and repository main on November 15, 2026.
+This archive includes the original Cradle artwork and public gameplay screenshots, refreshed December 16, 2026.
 Please preserve screenshot aspect ratios and do not imply that unannounced content is included in the current demo.
 "@
 
@@ -189,12 +189,7 @@ Set-Content -LiteralPath (Join-Path $kitRoot "Contact\Press_Contact.txt") -Value
 Set-Content -LiteralPath (Join-Path $kitRoot "Contact\Official_Links.txt") -Value $socialLinks -Encoding utf8
 
 Copy-Item -LiteralPath (Join-Path $projectRoot "assets\logo\steam-header.jpg") -Destination (Join-Path $kitRoot "Logos\The_Cradle_of_Life_Steam_Header.jpg")
-Copy-Item -LiteralPath (Join-Path $projectRoot "assets\logo\CradleOfLife_ShortcutLogo_512x512.png") -Destination (Join-Path $kitRoot "Logos\CradleOfLife_ShortcutLogo_512x512.png")
-Copy-Item -LiteralPath (Join-Path $projectRoot "assets\logo\CradleOfLife_MainLogo_1232x706.png") -Destination (Join-Path $kitRoot "Logos\CradleOfLife_MainLogo_1232x706.png")
 Copy-Item -LiteralPath (Join-Path $projectRoot "assets\key-art\cradle-key-art.png") -Destination (Join-Path $kitRoot "Key_Art\The_Cradle_of_Life_Key_Art.png")
-Copy-Item -LiteralPath (Join-Path $projectRoot "assets\key-art\CradleOfLife_MainCapsule_1232x706.png") -Destination (Join-Path $kitRoot "Key_Art\CradleOfLife_MainCapsule_1232x706.png")
-Copy-Item -LiteralPath (Join-Path $projectRoot "assets\key-art\CradleOfLife_VerticalCapsule_748x896.png") -Destination (Join-Path $kitRoot "Key_Art\CradleOfLife_VerticalCapsule_748x896.png")
-Copy-Item -LiteralPath (Join-Path $projectRoot "assets\key-art\CradleOfLife_ShortcutCapsule_512x512.png") -Destination (Join-Path $kitRoot "Key_Art\CradleOfLife_ShortcutCapsule_512x512.png")
 Copy-Item -LiteralPath (Join-Path $projectRoot "assets\key-art\steam-capsule.jpg") -Destination (Join-Path $kitRoot "Key_Art\The_Cradle_of_Life_Steam_Capsule.jpg")
 Copy-Item -LiteralPath (Join-Path $projectRoot "assets\key-art\steam-page-background.jpg") -Destination (Join-Path $kitRoot "Key_Art\The_Cradle_of_Life_Steam_Background.jpg")
 Copy-Item -LiteralPath (Join-Path $projectRoot "assets\trailer\official-trailer-poster.png") -Destination (Join-Path $kitRoot "Trailer\The_Cradle_of_Life_Official_Trailer_Poster.png")
@@ -202,7 +197,7 @@ Copy-Item -LiteralPath (Join-Path $projectRoot "assets\trailer\CradleOfLife_Offi
 Get-ChildItem -LiteralPath (Join-Path $projectRoot "output\pdf") -Filter "*.pdf" -File | Copy-Item -Destination (Join-Path $kitRoot "Fact_Sheet")
 $pantheonFiles = Get-ChildItem -LiteralPath (Join-Path $projectRoot "assets\pantheon") -File
 Copy-Item -LiteralPath $pantheonFiles.FullName -Destination (Join-Path $kitRoot "Key_Art\Pantheon")
-$screenshotFiles = Get-ChildItem -LiteralPath (Join-Path $projectRoot "assets\screenshots") -File
+$screenshotFiles = Get-ChildItem -LiteralPath (Join-Path $projectRoot "assets\screenshots") -Filter "*.jpg" -File
 Copy-Item -LiteralPath $screenshotFiles.FullName -Destination (Join-Path $kitRoot "Screenshots")
 
 function Copy-ConfiguredAsset {

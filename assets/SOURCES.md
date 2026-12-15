@@ -1,6 +1,6 @@
 # Asset Sources
 
-Selected on September 9, 2026, with gameplay, interface, trailer, and press assets refreshed November 6, 2026. The approved Steam capsule artwork was refreshed November 15, 2026. Original game files were copied without modifying the game repository.
+Selected on September 9, 2026, with gameplay, interface, trailer, and press assets refreshed November 6, 2026. The original Cradle artwork was restored and three Steam screenshots were added December 16, 2026.
 
 ## Current repository main
 
@@ -16,10 +16,10 @@ Source revision: `549b2daad3703abfbc0dfe933ed613b2c9b0170c`
 
 Store page: `https://store.steampowered.com/app/4580240/The_Cradle_of_Life/`
 
-- `assets/logo/steam-header.jpg` from the current Steam header image
-- `assets/key-art/steam-capsule.jpg` from the current 616 x 353 Steam capsule
-- `assets/key-art/steam-page-background.jpg` from the current Steam page background
-- `assets/screenshots/01-*.jpg` through `assets/screenshots/10-*.jpg` from selected current full-resolution Steam screenshots
+- `assets/logo/steam-header.jpg` and `assets/key-art/steam-capsule.jpg` from the original Steam header and 616 x 353 capsule
+- `assets/key-art/steam-page-background.jpg` from the original Steam page background
+- `assets/screenshots/01-*.jpg` through `assets/screenshots/10-*.jpg` from the original Steam screenshot selection, with the character creator refresh listed below
+- `assets/screenshots/13-thornvale-castle-entrance.jpg`, `14-shimmer-interior.jpg`, and `15-character-equipment.jpg` from the public Steam gallery (store screenshot IDs 12–14)
 - `assets/trailer/teaser-trailer-poster.jpg` from the current Steam teaser trailer poster
 - `assets/gameplay/CradleOfLife_Gameplay_TacticalCombat.*` from the approved Steam media source `english_battle.GIF`; MP4 preview encoded at the source 20 fps and GIF download at 15 fps
 - `assets/gameplay/CradleOfLife_Gameplay_Exploration.*` from the approved Steam media source `english_exploration.GIF`; MP4 preview encoded at the source 20 fps and GIF download at 15 fps
@@ -31,18 +31,6 @@ Store page: `https://store.steampowered.com/app/4580240/The_Cradle_of_Life/`
 - `assets/trailer/CradleOfLife_Official_Demo_Trailer_1080p.mp4` from the approved `Cradle of Life Trailer v3.mp4`, encoded as H.264/AAC with web fast-start
 - `assets/trailer/official-trailer-poster.png` from the approved trailer thumbnail
 - YouTube: `https://youtu.be/dXcrJQChVNU`
-
-## Approved Steam capsule artwork
-
-Copied from `Desktop/My Game/Advertisement/Steam Images/Steam Capsules with Logo/` on November 15, 2026:
-
-- `assets/key-art/CradleOfLife_MainCapsule_1232x706.png` from `CRADLE OF LIFE_MAIN CAPSULE_1232x706_.png`
-- `assets/key-art/CradleOfLife_VerticalCapsule_748x896.png` from `CRADLE OF LIFE_VERTICAL CAPSULE_748x896_.png`
-- `assets/key-art/CradleOfLife_LibraryHero_3840x1240.png` from `CRADLE OF LIFE_LIBRARY HERO_3840x1240_.png`
-- `assets/logo/CradleOfLife_ShortcutLogo_512x512.png` from `CRADLE OF LIFE_SHORTCUT_ICON_512x512_Logo.png`
-- `assets/logo/CradleOfLife_HeaderLogo_920x430.png` from `CRADLE OF LIFE_HEADER CAPSULE_920x430_LOGO.png`
-- `assets/logo/CradleOfLife_MainLogo_1232x706.png` from `CRADLE OF LIFE_MAIN CAPSULE_1232x706_LOGO.png`
-- `assets/key-art/CradleOfLife_ShortcutCapsule_512x512.png` from `CRADLE OF LIFE_SHORTCUT_ICON_512x512_.png`
 
 ## Localized fact sheets
 
